@@ -1,0 +1,16 @@
+
+package ex.pkg5;
+
+abstract class Funcionario {
+    protected String nome;
+
+    public Funcionario(String nome) {
+        this.nome = nome;
+    }
+
+    public abstract double calcularSalario();
+
+    public String getNome() {
+        return nome;
+    }
+}
